@@ -24,7 +24,7 @@
 <body>
 
 <h1>다음근무 개인정보 처리방침</h1>
-<p class="date">시행일: 2026년 10월 1일</p>
+<p class="date">시행일: 2026년 10월 1일 · 개정일: 2026년 11월 27일(익명 사용 통계 추가)</p>
 
 <p>다음근무는 카페·식당 같은 매장이 교대 사이에 문제, 재고, 체크리스트, 전달사항을 넘기도록 돕는 앱입니다.
 매장 사람들이 같은 기록을 보려면 서버에 저장해야 하므로, 아래 정보를 저장하고 그 목적에만 씁니다.</p>
@@ -37,9 +37,19 @@
   <li><strong>알림:</strong> 알림을 허용하면 기기의 푸시 알림 토큰.</li>
 </ul>
 
+<h2>익명 사용 통계</h2>
+<p>앱을 고치기 위해, 앱(휴대폰)은 다음 숫자만 보냅니다. 설치 때 무작위로 만든 익명 번호, 처음 연 날과 마지막으로 연 날, 앱을 연 날 수,
+알림 허용 여부, 로그인한 적이 있는지와 점주 권한으로 쓴 적이 있는지, 매장을 만들거나 초대 코드로 참여한 횟수,
+체크리스트·전달사항·신고 화면을 연 횟수와 보낸 횟수, 구독 화면을 연 횟수(들어온 경로별), 구독 버튼을 누른 횟수(상품별)와 결제 결과(성공·취소·실패),
+앱 버전, 기기 종류(iOS·Android), 앱 언어.</p>
+<p>적은 내용, 이름, 이메일, 매장 이름, 사진, 시각(날짜만 보냅니다), 위치, 기기 식별자나 광고 ID는 보내지 않습니다.
+익명 번호는 계정이나 기기 식별자와 연결되지 않고 앱을 지우면 사라집니다. 설정 › 현재 기기 › 「익명 사용 통계 보내기」에서 언제든 끌 수 있습니다.
+PC판은 이 숫자를 보내지 않습니다.</p>
+
 <h2>이용 목적</h2>
 <p>로그인, 같은 매장 사람끼리 기록 공유, 영업에 지장이 있는 신고 등의 알림에만 씁니다.
-광고, 사용 분석, 개인별 감시나 평가에 쓰지 않으며, 광고·분석 SDK를 넣지 않았습니다.</p>
+위 익명 사용 통계는 어느 단계에서 사용을 멈추는지 보고 앱을 고치는 데만 씁니다.
+광고, 개인별 감시나 평가에 쓰지 않으며, 광고 SDK나 외부 분석 SDK를 넣지 않았습니다.</p>
 
 <h2>누가 볼 수 있나요</h2>
 <p>매장 기록은 그 매장에 소속된 사람(점주, 매니저, 직원)만 볼 수 있습니다. 점주는 직원을 매장에서 내보낼 수 있고,
@@ -49,6 +59,7 @@
 <ul>
   <li>Supabase: 계정 인증과 데이터·사진 보관</li>
   <li>Expo, Apple(APNs), Google(FCM): 푸시 알림 전달</li>
+  <li>Cloudflare: 익명 사용 통계 보관(익명 번호마다 숫자 한 줄)</li>
 </ul>
 <p>개인정보를 판매하거나 위 목적 밖으로 제3자에게 제공하지 않습니다.</p>
 
@@ -70,7 +81,7 @@
 <hr>
 
 <h1>Next Shift (다음근무) Privacy Policy</h1>
-<p class="date">Effective: October 1, 2026</p>
+<p class="date">Effective: October 1, 2026 · Updated: November 27, 2026 (anonymous usage numbers)</p>
 
 <p>Next Shift helps cafés and restaurants hand over issues, inventory, checklists and notes between shifts.
 So that everyone in a store sees the same records, the information below is stored on a server and used only for that purpose.</p>
@@ -83,9 +94,20 @@ So that everyone in a store sees the same records, the information below is stor
   <li><strong>Notifications:</strong> the device push token, if you allow notifications.</li>
 </ul>
 
+<h2>Anonymous usage numbers</h2>
+<p>To improve the app, the phone app sends only these numbers: a random anonymous id made at install, the first and last day the app was opened,
+how many days it was opened, whether notifications were allowed, whether someone signed in and whether it was used with owner access,
+how many stores were created or joined with an invite code, how many checklist, handoff and report screens were opened and sent,
+how many times the subscription screen was opened (by where it came from), subscription buttons tapped (by product) and their results (success, cancel, fail),
+the app version, device type (iOS or Android) and app language.</p>
+<p>Nothing anyone wrote, no names, email, store names, photos, times of day (dates only), location, device identifiers or advertising id is sent.
+The anonymous id is not linked to your account or any device identifier and disappears when the app is deleted. Turn it off any time in Settings › This device › "Send anonymous usage numbers".
+The PC version does not send these numbers.</p>
+
 <h2>Why</h2>
 <p>Only to sign you in, share records within a store, and send notifications such as reports that disrupt business.
-Not for advertising, analytics, or monitoring or rating individuals. The app contains no advertising or analytics SDK.</p>
+The anonymous usage numbers above are used only to see where people stop using the app, and to fix it.
+Not for advertising, or monitoring or rating individuals. The app contains no advertising SDK or third-party analytics SDK.</p>
 
 <h2>Who can see it</h2>
 <p>Store records are visible only to members of that store (owner, managers, staff). The owner can remove a member, who then loses access to that store's records.</p>
@@ -94,6 +116,7 @@ Not for advertising, analytics, or monitoring or rating individuals. The app con
 <ul>
   <li>Supabase: authentication and storage of data and photos</li>
   <li>Expo, Apple (APNs), Google (FCM): delivery of push notifications</li>
+  <li>Cloudflare: storage of the anonymous usage numbers (one row of numbers per anonymous id)</li>
 </ul>
 <p>We do not sell personal data or share it beyond these purposes.</p>
 
