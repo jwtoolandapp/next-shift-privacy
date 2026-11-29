@@ -24,7 +24,7 @@
 <body>
 
 <h1>다음근무 개인정보 처리방침</h1>
-<p class="date">시행일: 2026년 10월 1일 · 개정일: 2026년 11월 27일(익명 사용 통계 추가)</p>
+<p class="date">시행일: 2026년 10월 1일 · 개정일: 2026년 11월 30일(PC 카드 결제 추가)</p>
 
 <p>다음근무는 카페·식당 같은 매장이 교대 사이에 문제, 재고, 체크리스트, 전달사항을 넘기도록 돕는 앱입니다.
 매장 사람들이 같은 기록을 보려면 서버에 저장해야 하므로, 아래 정보를 저장하고 그 목적에만 씁니다.</p>
@@ -35,6 +35,7 @@
   <li><strong>매장 기록:</strong> 매장 이름·업종·영업시간, 품목과 재고, 신고(문제)와 처리 이력, 체크리스트, 전달사항, 공지, 근무표, 거래처 정보(점주가 입력한 거래처 이름·연락처·발주 링크).</li>
   <li><strong>사진:</strong> 신고에 붙인 사진. 올리기 전에 기기에서 크기를 줄이고 위치 정보 등 사진 속 메타데이터를 지웁니다. 같은 매장 사람만 볼 수 있습니다.</li>
   <li><strong>알림:</strong> 알림을 허용하면 기기의 푸시 알림 토큰.</li>
+  <li><strong>PC 카드 결제:</strong> PC판에서 카드로 구독하면 카드 번호·유효기간은 토스페이먼츠가 받아 처리하고 다음근무는 받지 않습니다. 다음근무는 자동 결제에 쓰는 토스페이먼츠의 결제 키, 카드사와 가린 카드 번호(예: 신한 4330-12**-****-***1), 결제 기록(상품·금액·일시·주문 번호·결과)만 저장합니다. 휴대폰 앱의 구독은 App Store·Google Play가 처리합니다.</li>
 </ul>
 
 <h2>익명 사용 통계</h2>
@@ -60,6 +61,7 @@ PC판은 이 숫자를 보내지 않습니다.</p>
   <li>Supabase: 계정 인증과 데이터·사진 보관</li>
   <li>Expo, Apple(APNs), Google(FCM): 푸시 알림 전달</li>
   <li>Cloudflare: 익명 사용 통계 보관(익명 번호마다 숫자 한 줄)</li>
+  <li>토스페이먼츠: PC판 카드 결제와 자동 결제(전자결제 대행)</li>
 </ul>
 <p>개인정보를 판매하거나 위 목적 밖으로 제3자에게 제공하지 않습니다.</p>
 
@@ -69,9 +71,9 @@ PC판은 이 숫자를 보내지 않습니다.</p>
 
 <h2>보관과 삭제</h2>
 <ul>
-  <li>계정이 있는 동안 보관합니다.</li>
+  <li>계정이 있는 동안 보관합니다. PC 카드 결제 기록은 전자상거래법에 따라 5년 동안 보관합니다.</li>
   <li><strong>계정 삭제:</strong> 앱의 설정 › 내 정보 › 계정 삭제에서 바로 지울 수 있습니다. 로그인 정보는 즉시 삭제되고, 이름은 「탈퇴한 사용자」로 바뀝니다.
-    매장에 남긴 신고·전달사항 같은 기록은 매장의 업무 기록이므로 이름 없이 남습니다. 앱이 없을 때는 <a href="delete-account.html">계정 삭제 요청</a> 페이지를 보세요.</li>
+    매장에 남긴 신고·전달사항 같은 기록은 매장의 업무 기록이므로 이름 없이 남습니다. PC 카드 결제 구독은 계정 삭제와 함께 자동 결제가 멈추고 결제 키가 지워집니다. 앱이 없을 때는 <a href="delete-account.html">계정 삭제 요청</a> 페이지를 보세요.</li>
   <li><strong>매장 삭제:</strong> 점주가 매장을 삭제하면 그 매장의 모든 기록과 사진이 삭제됩니다. 매장을 가진 점주는 매장을 먼저 삭제한 뒤 계정을 삭제할 수 있습니다.</li>
 </ul>
 
@@ -81,7 +83,7 @@ PC판은 이 숫자를 보내지 않습니다.</p>
 <hr>
 
 <h1>Next Shift (다음근무) Privacy Policy</h1>
-<p class="date">Effective: October 1, 2026 · Updated: November 27, 2026 (anonymous usage numbers)</p>
+<p class="date">Effective: October 1, 2026 · Updated: November 30, 2026 (card payment on the PC)</p>
 
 <p>Next Shift helps cafés and restaurants hand over issues, inventory, checklists and notes between shifts.
 So that everyone in a store sees the same records, the information below is stored on a server and used only for that purpose.</p>
@@ -92,6 +94,7 @@ So that everyone in a store sees the same records, the information below is stor
   <li><strong>Store records:</strong> store name, type and hours, items and stock levels, reported issues and their handling, checklists, handoff notes, notices, schedules, and supplier details entered by the owner (supplier name, contact number, order link).</li>
   <li><strong>Photos:</strong> photos attached to reports. They are resized and stripped of location and other metadata on the device before upload, and only members of the same store can see them.</li>
   <li><strong>Notifications:</strong> the device push token, if you allow notifications.</li>
+  <li><strong>Card payment on the PC:</strong> when you subscribe by card on the PC version, Toss Payments receives and processes the card number and expiry; Next Shift never receives them. Next Shift stores only Toss Payments' key for automatic payments, the card company and masked card number (e.g. 4330-12**-****-***1), and the payment record (product, amount, time, order number, result). Subscriptions in the phone app are handled by the App Store and Google Play.</li>
 </ul>
 
 <h2>Anonymous usage numbers</h2>
@@ -117,6 +120,7 @@ Not for advertising, or monitoring or rating individuals. The app contains no ad
   <li>Supabase: authentication and storage of data and photos</li>
   <li>Expo, Apple (APNs), Google (FCM): delivery of push notifications</li>
   <li>Cloudflare: storage of the anonymous usage numbers (one row of numbers per anonymous id)</li>
+  <li>Toss Payments: card payment and automatic payments on the PC version (payment gateway)</li>
 </ul>
 <p>We do not sell personal data or share it beyond these purposes.</p>
 
@@ -126,9 +130,9 @@ You can turn any permission off in your device settings and keep using the rest 
 
 <h2>Retention and deletion</h2>
 <ul>
-  <li>Data is kept while your account exists.</li>
+  <li>Data is kept while your account exists. PC card payment records are kept for 5 years, as Korean e-commerce law requires.</li>
   <li><strong>Delete your account</strong> in Settings › My info › Delete account. Your login is deleted immediately and your name becomes "탈퇴한 사용자" (former member).
-    Records you left in a store (reports, notes) stay as the store's business records without your name. Without the app, see <a href="delete-account.html">Account deletion request</a>.</li>
+    Records you left in a store (reports, notes) stay as the store's business records without your name. A PC card subscription stops charging and its payment key is deleted with the account. Without the app, see <a href="delete-account.html">Account deletion request</a>.</li>
   <li><strong>Deleting a store</strong> (owner) deletes all of that store's records and photos. An owner deletes their stores first, then the account.</li>
 </ul>
 
