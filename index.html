@@ -24,7 +24,7 @@
 <body>
 
 <h1>다음근무 개인정보 처리방침</h1>
-<p class="date">시행일: 2026년 10월 1일 · 개정일: 2026년 11월 30일(PC 카드 결제 추가)</p>
+<p class="date">시행일: 2026년 10월 1일 · 개정일: 2026년 12월 25일(1.0.3 버전부터 익명 사용 통계는 허용한 경우에만 전송, 구독 정보 항목 추가)</p>
 
 <p>다음근무는 카페·식당 같은 매장이 교대 사이에 문제, 재고, 체크리스트, 전달사항을 넘기도록 돕는 앱입니다.
 매장 사람들이 같은 기록을 보려면 서버에 저장해야 하므로, 아래 정보를 저장하고 그 목적에만 씁니다.</p>
@@ -35,16 +35,17 @@
   <li><strong>매장 기록:</strong> 매장 이름·업종·영업시간, 품목과 재고, 신고(문제)와 처리 이력, 체크리스트, 전달사항, 공지, 근무표, 거래처 정보(점주가 입력한 거래처 이름·연락처·발주 링크).</li>
   <li><strong>사진:</strong> 신고에 붙인 사진. 올리기 전에 기기에서 크기를 줄이고 위치 정보 등 사진 속 메타데이터를 지웁니다. 같은 매장 사람만 볼 수 있습니다.</li>
   <li><strong>알림:</strong> 알림을 허용하면 기기의 푸시 알림 토큰.</li>
-  <li><strong>PC 카드 결제:</strong> PC판에서 카드로 구독하면 카드 번호·유효기간은 토스페이먼츠가 받아 처리하고 다음근무는 받지 않습니다. 다음근무는 자동 결제에 쓰는 토스페이먼츠의 결제 키, 카드사와 가린 카드 번호(예: 신한 4330-12**-****-***1), 결제 기록(상품·금액·일시·주문 번호·결과)만 저장합니다. 휴대폰 앱의 구독은 App Store·Google Play가 처리합니다.</li>
+  <li><strong>구독:</strong> 구독 여부와 무료 체험, 상품, 만료일·갱신 상태, 구독한 스토어(App Store·Google Play). 결제는 App Store·Google Play가 처리하며 다음근무는 카드 정보를 받지 않습니다. PC판에서는 결제하지 않습니다.</li>
 </ul>
 
 <h2>익명 사용 통계</h2>
-<p>앱을 고치기 위해, 앱(휴대폰)은 다음 숫자만 보냅니다. 설치 때 무작위로 만든 익명 번호, 처음 연 날과 마지막으로 연 날, 앱을 연 날 수,
+<p>휴대폰 앱은 1.0.3 버전부터 처음 켤 때 먼저 묻고, 「허용」을 고른 경우에만 앱을 고치기 위해 다음 숫자를 보냅니다. 「허용 안 함」을 골라도 모든 기능을 똑같이 쓸 수 있습니다. 보내는 숫자는 설치 때 무작위로 만든 익명 번호, 처음 연 날과 마지막으로 연 날, 앱을 연 날 수,
 알림 허용 여부, 로그인한 적이 있는지와 점주 권한으로 쓴 적이 있는지, 매장을 만들거나 초대 코드로 참여한 횟수,
 체크리스트·전달사항·신고 화면을 연 횟수와 보낸 횟수, 구독 화면을 연 횟수(들어온 경로별), 구독 버튼을 누른 횟수(상품별)와 결제 결과(성공·취소·실패),
-앱 버전, 기기 종류(iOS·Android), 앱 언어.</p>
+앱 버전, 기기 종류(iOS·Android), 앱 언어입니다.</p>
 <p>적은 내용, 이름, 이메일, 매장 이름, 사진, 시각(날짜만 보냅니다), 위치, 기기 식별자나 광고 ID는 보내지 않습니다.
-익명 번호는 계정이나 기기 식별자와 연결되지 않고 앱을 지우면 사라집니다. 설정 › 현재 기기 › 「익명 사용 통계 보내기」에서 언제든 끌 수 있습니다.
+익명 번호는 계정이나 기기 식별자와 연결되지 않고 앱을 지우면 사라집니다. 설정의 「익명 사용 통계 보내기」에서 언제든 끌 수 있고, 끄면 바로 멈춥니다.
+1.0.3보다 낮은 버전은 묻지 않고 보냅니다. 점주와 매니저는 같은 설정에서 끌 수 있고, 직원 계정은 1.0.3 버전부터 끌 수 있습니다.
 PC판은 이 숫자를 보내지 않습니다.</p>
 
 <h2>이용 목적</h2>
@@ -61,7 +62,6 @@ PC판은 이 숫자를 보내지 않습니다.</p>
   <li>Supabase: 계정 인증과 데이터·사진 보관</li>
   <li>Expo, Apple(APNs), Google(FCM): 푸시 알림 전달</li>
   <li>Cloudflare: 익명 사용 통계 보관(익명 번호마다 숫자 한 줄)</li>
-  <li>토스페이먼츠: PC판 카드 결제와 자동 결제(전자결제 대행)</li>
 </ul>
 <p>개인정보를 판매하거나 위 목적 밖으로 제3자에게 제공하지 않습니다.</p>
 
@@ -71,9 +71,9 @@ PC판은 이 숫자를 보내지 않습니다.</p>
 
 <h2>보관과 삭제</h2>
 <ul>
-  <li>계정이 있는 동안 보관합니다. PC 카드 결제 기록은 전자상거래법에 따라 5년 동안 보관합니다.</li>
+  <li>계정이 있는 동안 보관합니다.</li>
   <li><strong>계정 삭제:</strong> 앱의 설정 › 내 정보 › 계정 삭제에서 바로 지울 수 있습니다. 로그인 정보는 즉시 삭제되고, 이름은 「탈퇴한 사용자」로 바뀝니다.
-    매장에 남긴 신고·전달사항 같은 기록은 매장의 업무 기록이므로 이름 없이 남습니다. PC 카드 결제 구독은 계정 삭제와 함께 자동 결제가 멈추고 결제 키가 지워집니다. 앱이 없을 때는 <a href="delete-account.html">계정 삭제 요청</a> 페이지를 보세요.</li>
+    매장에 남긴 신고·전달사항 같은 기록은 매장의 업무 기록이므로 이름 없이 남습니다. 앱이 없을 때는 <a href="delete-account.html">계정 삭제 요청</a> 페이지를 보세요.</li>
   <li><strong>매장 삭제:</strong> 점주가 매장을 삭제하면 그 매장의 모든 기록과 사진이 삭제됩니다. 매장을 가진 점주는 매장을 먼저 삭제한 뒤 계정을 삭제할 수 있습니다.</li>
 </ul>
 
@@ -83,7 +83,7 @@ PC판은 이 숫자를 보내지 않습니다.</p>
 <hr>
 
 <h1>Next Shift (다음근무) Privacy Policy</h1>
-<p class="date">Effective: October 1, 2026 · Updated: November 30, 2026 (card payment on the PC)</p>
+<p class="date">Effective: October 1, 2026 · Updated: December 25, 2026 (from version 1.0.3, anonymous usage numbers are sent only if you allow them; subscription information added)</p>
 
 <p>Next Shift helps cafés and restaurants hand over issues, inventory, checklists and notes between shifts.
 So that everyone in a store sees the same records, the information below is stored on a server and used only for that purpose.</p>
@@ -94,17 +94,18 @@ So that everyone in a store sees the same records, the information below is stor
   <li><strong>Store records:</strong> store name, type and hours, items and stock levels, reported issues and their handling, checklists, handoff notes, notices, schedules, and supplier details entered by the owner (supplier name, contact number, order link).</li>
   <li><strong>Photos:</strong> photos attached to reports. They are resized and stripped of location and other metadata on the device before upload, and only members of the same store can see them.</li>
   <li><strong>Notifications:</strong> the device push token, if you allow notifications.</li>
-  <li><strong>Card payment on the PC:</strong> when you subscribe by card on the PC version, Toss Payments receives and processes the card number and expiry; Next Shift never receives them. Next Shift stores only Toss Payments' key for automatic payments, the card company and masked card number (e.g. 4330-12**-****-***1), and the payment record (product, amount, time, order number, result). Subscriptions in the phone app are handled by the App Store and Google Play.</li>
+  <li><strong>Subscription:</strong> whether you have a subscription or free trial, the plan, its expiry and renewal status, and the store it was bought in (App Store or Google Play). Payment is handled by the App Store and Google Play; Next Shift never receives card details. Nothing is sold on the PC version.</li>
 </ul>
 
 <h2>Anonymous usage numbers</h2>
-<p>To improve the app, the phone app sends only these numbers: a random anonymous id made at install, the first and last day the app was opened,
+<p>From version 1.0.3 the phone app asks the first time it is opened, and sends these numbers, to improve the app, only if you choose "Allow". Every feature works the same if you don't. The numbers are: a random anonymous id made at install, the first and last day the app was opened,
 how many days it was opened, whether notifications were allowed, whether someone signed in and whether it was used with owner access,
 how many stores were created or joined with an invite code, how many checklist, handoff and report screens were opened and sent,
 how many times the subscription screen was opened (by where it came from), subscription buttons tapped (by product) and their results (success, cancel, fail),
 the app version, device type (iOS or Android) and app language.</p>
 <p>Nothing anyone wrote, no names, email, store names, photos, times of day (dates only), location, device identifiers or advertising id is sent.
-The anonymous id is not linked to your account or any device identifier and disappears when the app is deleted. Turn it off any time in Settings › This device › "Send anonymous usage numbers".
+The anonymous id is not linked to your account or any device identifier and disappears when the app is deleted. Turn it off any time in Settings with "Send anonymous usage numbers"; sending stops at once.
+Versions before 1.0.3 send them without asking: owners and managers can turn them off in the same setting, and staff accounts can from version 1.0.3.
 The PC version does not send these numbers.</p>
 
 <h2>Why</h2>
@@ -120,7 +121,6 @@ Not for advertising, or monitoring or rating individuals. The app contains no ad
   <li>Supabase: authentication and storage of data and photos</li>
   <li>Expo, Apple (APNs), Google (FCM): delivery of push notifications</li>
   <li>Cloudflare: storage of the anonymous usage numbers (one row of numbers per anonymous id)</li>
-  <li>Toss Payments: card payment and automatic payments on the PC version (payment gateway)</li>
 </ul>
 <p>We do not sell personal data or share it beyond these purposes.</p>
 
@@ -130,9 +130,9 @@ You can turn any permission off in your device settings and keep using the rest 
 
 <h2>Retention and deletion</h2>
 <ul>
-  <li>Data is kept while your account exists. PC card payment records are kept for 5 years, as Korean e-commerce law requires.</li>
+  <li>Data is kept while your account exists.</li>
   <li><strong>Delete your account</strong> in Settings › My info › Delete account. Your login is deleted immediately and your name becomes "탈퇴한 사용자" (former member).
-    Records you left in a store (reports, notes) stay as the store's business records without your name. A PC card subscription stops charging and its payment key is deleted with the account. Without the app, see <a href="delete-account.html">Account deletion request</a>.</li>
+    Records you left in a store (reports, notes) stay as the store's business records without your name. Without the app, see <a href="delete-account.html">Account deletion request</a>.</li>
   <li><strong>Deleting a store</strong> (owner) deletes all of that store's records and photos. An owner deletes their stores first, then the account.</li>
 </ul>
 
